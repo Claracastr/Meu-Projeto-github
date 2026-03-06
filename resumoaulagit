@@ -1,0 +1,129 @@
+Resumo do Curso – Git e GitHub
+Inicializando um repositório
+Inicializar repositório:
+git init
+
+Clonar um repositório existente:
+git clone <url-do-repositorio>
+Ciclo de vida dos arquivos no Git
+Estados dos arquivos:
+Untracked → Modified → Staged → Committed
+
+Verificar status:
+git status
+
+Adicionar arquivo ao stage:
+git add <arquivo>
+
+Adicionar todos os arquivos:
+git add .
+
+Criar commit:
+git commit -m "mensagem do commit"
+
+Adicionar e commitar arquivos rastreados:
+git commit -am "mensagem do commit"
+Visualização de alterações
+Ver alterações antes do commit:
+git diff
+
+Ver alterações no stage:
+git diff --cached
+
+Comparar commits:
+git diff <commit1> <commit2>
+
+Histórico de alterações de um arquivo:
+git blame <arquivo>
+
+Detalhes de um commit:
+git show <commit>
+
+Histórico de commits:
+git log
+Trabalhando com repositórios remotos
+Buscar alterações do remoto:
+git fetch
+
+Atualizar repositório local:
+git pull
+
+Atualizar com rebase:
+git pull --rebase
+
+Enviar alterações:
+git push
+
+Fluxo comum de trabalho:
+git status
+git add .
+git commit -m "descrição da alteração"
+git push
+Branches
+Listar branches:
+git branch
+
+Criar branch:
+git branch <nome-da-branch>
+
+Trocar de branch:
+git checkout <nome-da-branch>
+
+Forma moderna:
+git switch <nome-da-branch>
+
+Criar e trocar branch:
+git checkout -b <nome-da-branch>
+
+Forma moderna:
+git switch -c <nome-da-branch>
+
+Deletar branch:
+git branch -d <nome-da-branch>
+Merge e Rebase
+Fazer merge:
+git merge <nome-da-branch>
+
+Usar rebase:
+git rebase <branch>
+Desfazendo alterações
+Remover arquivo do stage:
+git reset <arquivo>
+
+Restaurar arquivo:
+git restore <arquivo>
+
+Voltar ao último commit (cuidado):
+git reset --hard
+Tags
+Criar tag:
+git tag <nome-da-tag>
+
+Listar tags:
+git tag
+
+Enviar tags:
+git push --tags
+Extras
+Arquivo .gitignore:
+Define arquivos/pastas que não devem ser versionados.
+
+Exemplo:
+node_modules
+.env
+dist
+
+Git stash:
+Salvar alterações temporárias:
+git stash
+
+Recuperar alterações:
+git stash pop
+
+Alias (atalhos):
+git config --global alias.st status
+
+Uso:
+git st
+
+O Git é uma ferramenta essencial para controle de versão, permitindo acompanhar mudanças no código, trabalhar com múltiplas versões e colaborar em equipe. Com comandos como add, commit, push, branch e merge, é possível organizar o desenvolvimento de projetos de forma estruturada e segura.
